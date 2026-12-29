@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-navy-950 text-white antialiased;
+  }
+  ::selection {
+    @apply bg-emerald-500/30 text-white;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: theme('colors.navy.950');
+  }
+  ::-webkit-scrollbar-thumb {
+    background: theme('colors.navy.700');
+    border-radius: 8px;
+    border: 2px solid theme('colors.navy.950');
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: theme('colors.navy.600');
+  }
+}
